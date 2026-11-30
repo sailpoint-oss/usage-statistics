@@ -2,12 +2,12 @@
   {
     "platform": "NPM",
     "name": "sailpoint-api-client",
-    "timestamp": "2026-11-23T00:03:18.037Z",
+    "timestamp": "2026-11-30T00:03:20.414Z",
     "metrics": {
-      "downloadsTotal": 279429,
-      "downloadsMonthly": 20724,
-      "downloadsWeekly": 2491,
-      "downloadsDaily": 126,
+      "downloadsTotal": 284748,
+      "downloadsMonthly": 11109,
+      "downloadsWeekly": 3561,
+      "downloadsDaily": 286,
       "downloadsRange": [
         {
           "downloads": 0,
@@ -5186,7 +5186,7 @@
           "day": "2026-09-14"
         },
         {
-          "downloads": 0,
+          "downloads": 1068,
           "day": "2026-09-15"
         },
         {
@@ -5270,7 +5270,7 @@
           "day": "2026-10-05"
         },
         {
-          "downloads": 0,
+          "downloads": 425,
           "day": "2026-10-06"
         },
         {
@@ -5306,7 +5306,7 @@
           "day": "2026-10-14"
         },
         {
-          "downloads": 0,
+          "downloads": 265,
           "day": "2026-10-15"
         },
         {
@@ -5458,12 +5458,40 @@
           "day": "2026-11-21"
         },
         {
-          "downloads": 0,
+          "downloads": 411,
           "day": "2026-11-22"
         },
         {
-          "downloads": 0,
+          "downloads": 821,
           "day": "2026-11-23"
+        },
+        {
+          "downloads": 569,
+          "day": "2026-11-24"
+        },
+        {
+          "downloads": 437,
+          "day": "2026-11-25"
+        },
+        {
+          "downloads": 665,
+          "day": "2026-11-26"
+        },
+        {
+          "downloads": 372,
+          "day": "2026-11-27"
+        },
+        {
+          "downloads": 286,
+          "day": "2026-11-28"
+        },
+        {
+          "downloads": 0,
+          "day": "2026-11-29"
+        },
+        {
+          "downloads": 0,
+          "day": "2026-11-30"
         }
       ]
     }
@@ -5471,7 +5499,7 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/sailpoint-cli",
-    "timestamp": "2026-11-23T00:03:20.154Z",
+    "timestamp": "2026-11-30T00:03:22.416Z",
     "metrics": {
       "stars": 50,
       "forks": 39,
@@ -5481,19 +5509,19 @@
       "closedIssues": 36,
       "language": "Go",
       "size": 89594,
-      "repositoryAge": 1585,
-      "lastActivity": 2,
+      "repositoryAge": 1592,
+      "lastActivity": 9,
       "releaseCount": 40,
-      "totalReleaseDownloads": 26700,
-      "latestReleaseDownloads": 986,
-      "viewsCount": 505,
+      "totalReleaseDownloads": 27436,
+      "latestReleaseDownloads": 1402,
+      "viewsCount": 393,
       "uniqueVisitors": 180,
       "latestRelease": "2.8.0",
-      "clonesCount": 470,
+      "clonesCount": 677,
       "topics": 6,
       "license": "MIT License",
       "defaultBranch": "main",
-      "downloadsTotal": 26700,
+      "downloadsTotal": 27436,
       "downloadRange": [
         {
           "day": "2022-08-19T20:12:00Z",
@@ -5622,7 +5650,7 @@
         },
         {
           "day": "2024-11-14T00:58:21Z",
-          "downloads": 1565,
+          "downloads": 1566,
           "tagName": "2.1.9"
         },
         {
@@ -5647,12 +5675,12 @@
         },
         {
           "day": "2025-06-03T14:37:59Z",
-          "downloads": 2533,
+          "downloads": 2538,
           "tagName": "2.2.5"
         },
         {
           "day": "2026-01-08T22:04:19Z",
-          "downloads": 2997,
+          "downloads": 3002,
           "tagName": "2.2.10"
         },
         {
@@ -5662,60 +5690,60 @@
         },
         {
           "day": "2026-06-02T23:06:43Z",
-          "downloads": 2647,
+          "downloads": 2687,
           "tagName": "2.2.12"
         },
         {
           "day": "2026-08-20T20:50:38Z",
-          "downloads": 936,
+          "downloads": 967,
           "tagName": "2.3.0"
         },
         {
           "day": "2026-08-26T15:00:27Z",
-          "downloads": 1297,
+          "downloads": 1357,
           "tagName": "2.4.0"
         },
         {
           "day": "2026-09-11T19:07:49Z",
-          "downloads": 1097,
+          "downloads": 1133,
           "tagName": "2.5.0"
         },
         {
           "day": "2026-09-29T15:35:54Z",
-          "downloads": 580,
+          "downloads": 631,
           "tagName": "2.6.0"
         },
         {
           "day": "2026-10-01T16:42:28Z",
-          "downloads": 2911,
+          "downloads": 3002,
           "tagName": "2.7.0"
         },
         {
           "day": "2026-11-09T20:26:46Z",
-          "downloads": 986,
+          "downloads": 1402,
           "tagName": "2.8.0"
         }
       ],
       "assetTotalsByName": {
-        "sail_linux_tar.gz": 808,
+        "sail_linux_tar.gz": 839,
         "sail_linux_i386_tar.gz": 48,
-        "sail_linux_armv6_tar.gz": 149,
-        "sail_linux_arm64_tar.gz": 316,
-        "sail_macos_tar.gz": 201,
-        "sail_macos_arm64_tar.gz": 2997,
-        "sail_linux_386_deb": 294,
-        "sail_linux_amd64_deb": 4348,
-        "sail_linux_armv6_deb": 183,
-        "sail_linux_arm64_deb": 300,
-        "sail_linux_386_rpm": 273,
-        "sail_linux_amd64_rpm": 402,
-        "sail_linux_arm64_rpm": 234,
-        "sail_linux_armv6_rpm": 225,
-        "sail_windows_386_zip": 3140,
-        "sail_windows_amd64_zip": 3175,
-        "sail_windows_arm64_zip": 1346,
-        "sail_windows_amd64_msi": 6122,
-        "sail_txt": 655,
+        "sail_linux_armv6_tar.gz": 150,
+        "sail_linux_arm64_tar.gz": 319,
+        "sail_macos_tar.gz": 202,
+        "sail_macos_arm64_tar.gz": 3019,
+        "sail_linux_386_deb": 295,
+        "sail_linux_amd64_deb": 4483,
+        "sail_linux_armv6_deb": 184,
+        "sail_linux_arm64_deb": 302,
+        "sail_linux_386_rpm": 275,
+        "sail_linux_amd64_rpm": 407,
+        "sail_linux_arm64_rpm": 237,
+        "sail_linux_armv6_rpm": 226,
+        "sail_windows_386_zip": 3241,
+        "sail_windows_amd64_zip": 3275,
+        "sail_windows_arm64_zip": 1429,
+        "sail_windows_amd64_msi": 6340,
+        "sail_txt": 681,
         "sail_windows_i386_zip": 29,
         "sail_windows_zip": 191,
         "sail_macos_amd64_tar.gz": 575,
@@ -5741,7 +5769,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 201
+            "downloads": 218
           },
           {
             "tagName": "2.7.0",
@@ -5761,7 +5789,7 @@
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 168
+            "downloads": 182
           },
           {
             "tagName": "2.3.0",
@@ -5875,7 +5903,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 1
+            "downloads": 2
           },
           {
             "tagName": "2.7.0",
@@ -6012,7 +6040,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 6
+            "downloads": 8
           },
           {
             "tagName": "2.7.0",
@@ -6027,7 +6055,7 @@
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 6
+            "downloads": 7
           },
           {
             "tagName": "2.4.0",
@@ -6194,7 +6222,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 5
+            "downloads": 6
           },
           {
             "tagName": "2.7.0",
@@ -6261,7 +6289,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 106
+            "downloads": 128
           },
           {
             "tagName": "2.7.0",
@@ -6443,7 +6471,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 5
+            "downloads": 6
           },
           {
             "tagName": "2.7.0",
@@ -6580,12 +6608,12 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 242
+            "downloads": 342
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 857
+            "downloads": 878
           },
           {
             "tagName": "2.6.0",
@@ -6610,7 +6638,7 @@
           {
             "tagName": "2.2.12",
             "day": "2026-06-02T23:06:43Z",
-            "downloads": 1167
+            "downloads": 1176
           },
           {
             "tagName": "2.2.11",
@@ -6620,7 +6648,7 @@
           {
             "tagName": "2.2.10",
             "day": "2026-01-08T22:04:19Z",
-            "downloads": 398
+            "downloads": 403
           },
           {
             "tagName": "2.2.5",
@@ -6717,7 +6745,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "tagName": "2.7.0",
@@ -6854,7 +6882,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "tagName": "2.7.0",
@@ -6869,7 +6897,7 @@
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 5
+            "downloads": 6
           },
           {
             "tagName": "2.4.0",
@@ -6991,7 +7019,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 5
           },
           {
             "tagName": "2.7.0",
@@ -7128,7 +7156,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 8
           },
           {
             "tagName": "2.7.0",
@@ -7265,7 +7293,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 6
           },
           {
             "tagName": "2.7.0",
@@ -7402,7 +7430,7 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 3
+            "downloads": 4
           },
           {
             "tagName": "2.7.0",
@@ -7539,37 +7567,37 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 77
+            "downloads": 119
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 301
+            "downloads": 316
           },
           {
             "tagName": "2.6.0",
             "day": "2026-09-29T15:35:54Z",
-            "downloads": 97
+            "downloads": 106
           },
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 205
+            "downloads": 212
           },
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 169
+            "downloads": 176
           },
           {
             "tagName": "2.3.0",
             "day": "2026-08-20T20:50:38Z",
-            "downloads": 164
+            "downloads": 174
           },
           {
             "tagName": "2.2.12",
             "day": "2026-06-02T23:06:43Z",
-            "downloads": 251
+            "downloads": 260
           },
           {
             "tagName": "2.2.11",
@@ -7584,7 +7612,7 @@
           {
             "tagName": "2.2.5",
             "day": "2025-06-03T14:37:59Z",
-            "downloads": 760
+            "downloads": 762
           },
           {
             "tagName": "2.2.4",
@@ -7666,37 +7694,37 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 102
+            "downloads": 135
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 415
+            "downloads": 432
           },
           {
             "tagName": "2.6.0",
             "day": "2026-09-29T15:35:54Z",
-            "downloads": 104
+            "downloads": 118
           },
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 177
+            "downloads": 184
           },
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 182
+            "downloads": 190
           },
           {
             "tagName": "2.3.0",
             "day": "2026-08-20T20:50:38Z",
-            "downloads": 246
+            "downloads": 253
           },
           {
             "tagName": "2.2.12",
             "day": "2026-06-02T23:06:43Z",
-            "downloads": 436
+            "downloads": 449
           },
           {
             "tagName": "2.2.11",
@@ -7711,7 +7739,7 @@
           {
             "tagName": "2.2.5",
             "day": "2025-06-03T14:37:59Z",
-            "downloads": 144
+            "downloads": 145
           },
           {
             "tagName": "2.2.4",
@@ -7838,37 +7866,37 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 43
+            "downloads": 66
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 150
+            "downloads": 162
           },
           {
             "tagName": "2.6.0",
             "day": "2026-09-29T15:35:54Z",
-            "downloads": 91
+            "downloads": 104
           },
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 121
+            "downloads": 131
           },
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 120
+            "downloads": 126
           },
           {
             "tagName": "2.3.0",
             "day": "2026-08-20T20:50:38Z",
-            "downloads": 140
+            "downloads": 147
           },
           {
             "tagName": "2.2.12",
             "day": "2026-06-02T23:06:43Z",
-            "downloads": 185
+            "downloads": 194
           },
           {
             "tagName": "2.2.11",
@@ -7883,7 +7911,7 @@
           {
             "tagName": "2.2.5",
             "day": "2025-06-03T14:37:59Z",
-            "downloads": 23
+            "downloads": 25
           },
           {
             "tagName": "2.2.4",
@@ -7908,7 +7936,7 @@
           {
             "tagName": "2.1.9",
             "day": "2024-11-14T00:58:21Z",
-            "downloads": 81
+            "downloads": 82
           },
           {
             "tagName": "2.1.8",
@@ -8020,32 +8048,32 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 158
+            "downloads": 314
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 645
+            "downloads": 664
           },
           {
             "tagName": "2.6.0",
             "day": "2026-09-29T15:35:54Z",
-            "downloads": 171
+            "downloads": 186
           },
           {
             "tagName": "2.5.0",
             "day": "2026-09-11T19:07:49Z",
-            "downloads": 334
+            "downloads": 344
           },
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 271
+            "downloads": 282
           },
           {
             "tagName": "2.3.0",
             "day": "2026-08-20T20:50:38Z",
-            "downloads": 264
+            "downloads": 271
           },
           {
             "tagName": "2.2.12",
@@ -8142,12 +8170,12 @@
           {
             "tagName": "2.8.0",
             "day": "2026-11-09T20:26:46Z",
-            "downloads": 21
+            "downloads": 26
           },
           {
             "tagName": "2.7.0",
             "day": "2026-10-01T16:42:28Z",
-            "downloads": 99
+            "downloads": 106
           },
           {
             "tagName": "2.6.0",
@@ -8162,7 +8190,7 @@
           {
             "tagName": "2.4.0",
             "day": "2026-08-26T15:00:27Z",
-            "downloads": 166
+            "downloads": 180
           },
           {
             "tagName": "2.3.0",
@@ -8785,25 +8813,25 @@
         ]
       },
       "assetTotalsByParsedKey": {
-        "sail_linux_tar.gz": 808,
+        "sail_linux_tar.gz": 839,
         "sail_linux_i386_tar.gz": 48,
-        "sail_linux_armv6_tar.gz": 149,
-        "sail_linux_arm64_tar.gz": 316,
-        "sail_macos_tar.gz": 201,
-        "sail_macos_arm64_tar.gz": 2997,
-        "sail_linux_386_deb": 294,
-        "sail_linux_amd64_deb": 4348,
-        "sail_linux_armv6_deb": 183,
-        "sail_linux_arm64_deb": 300,
-        "sail_linux_386_rpm": 273,
-        "sail_linux_amd64_rpm": 402,
-        "sail_linux_arm64_rpm": 234,
-        "sail_linux_armv6_rpm": 225,
-        "sail_windows_386_zip": 3140,
-        "sail_windows_amd64_zip": 3175,
-        "sail_windows_arm64_zip": 1346,
-        "sail_windows_amd64_msi": 6122,
-        "sail_txt": 655,
+        "sail_linux_armv6_tar.gz": 150,
+        "sail_linux_arm64_tar.gz": 319,
+        "sail_macos_tar.gz": 202,
+        "sail_macos_arm64_tar.gz": 3019,
+        "sail_linux_386_deb": 295,
+        "sail_linux_amd64_deb": 4483,
+        "sail_linux_armv6_deb": 184,
+        "sail_linux_arm64_deb": 302,
+        "sail_linux_386_rpm": 275,
+        "sail_linux_amd64_rpm": 407,
+        "sail_linux_arm64_rpm": 237,
+        "sail_linux_armv6_rpm": 226,
+        "sail_windows_386_zip": 3241,
+        "sail_windows_amd64_zip": 3275,
+        "sail_windows_arm64_zip": 1429,
+        "sail_windows_amd64_msi": 6340,
+        "sail_txt": 681,
         "sail_windows_i386_zip": 29,
         "sail_windows_zip": 191,
         "sail_macos_amd64_tar.gz": 575,
@@ -8825,38 +8853,38 @@
         "connector_txt": 12
       },
       "totalsByOs": {
-        "linux": 8137,
-        "macos": 3826,
-        "windows": 14064
+        "linux": 8322,
+        "macos": 3849,
+        "windows": 14566
       },
       "totalsByArch": {
-        "386": 3846,
+        "386": 3950,
         "i386": 77,
-        "armv6": 557,
-        "arm64": 5276,
-        "amd64": 15071
+        "armv6": 560,
+        "arm64": 5389,
+        "amd64": 15529
       },
       "totalsByFormat": {
-        "tar.gz": 5704,
-        "deb": 5125,
-        "rpm": 1134,
-        "zip": 7942,
-        "msi": 6122,
-        "txt": 673
+        "tar.gz": 5762,
+        "deb": 5264,
+        "rpm": 1145,
+        "zip": 8226,
+        "msi": 6340,
+        "txt": 699
       },
       "totalsByVariant": {},
       "attributeReleaseSeries": {
         "os": {
           "linux": {
-            "2.8.0": 474,
-            "2.7.0": 1061,
+            "2.8.0": 608,
+            "2.7.0": 1082,
             "2.6.0": 59,
-            "2.5.0": 120,
-            "2.4.0": 314,
+            "2.5.0": 122,
+            "2.4.0": 328,
             "2.3.0": 97,
-            "2.2.12": 1300,
+            "2.2.12": 1309,
             "2.2.11": 46,
-            "2.2.10": 734,
+            "2.2.10": 739,
             "2.2.5": 445,
             "2.2.4": 218,
             "2.2.3": 164,
@@ -8889,7 +8917,7 @@
             "0.0.2": 25
           },
           "macos": {
-            "2.8.0": 111,
+            "2.8.0": 134,
             "2.7.0": 240,
             "2.6.0": 44,
             "2.5.0": 127,
@@ -8930,21 +8958,21 @@
             "0.0.2": 20
           },
           "windows": {
-            "2.8.0": 380,
-            "2.7.0": 1511,
-            "2.6.0": 463,
-            "2.5.0": 837,
-            "2.4.0": 742,
-            "2.3.0": 814,
-            "2.2.12": 1053,
+            "2.8.0": 634,
+            "2.7.0": 1574,
+            "2.6.0": 514,
+            "2.5.0": 871,
+            "2.4.0": 774,
+            "2.3.0": 845,
+            "2.2.12": 1084,
             "2.2.11": 62,
             "2.2.10": 1813,
-            "2.2.5": 1588,
+            "2.2.5": 1593,
             "2.2.4": 233,
             "2.2.3": 239,
             "2.2.2": 58,
             "2.1.10": 189,
-            "2.1.9": 965,
+            "2.1.9": 966,
             "2.1.8": 386,
             "2.1.7": 78,
             "2.1.6": 85,
@@ -8973,16 +9001,16 @@
         },
         "arch": {
           "386": {
-            "2.8.0": 85,
-            "2.7.0": 319,
-            "2.6.0": 104,
-            "2.5.0": 219,
-            "2.4.0": 180,
-            "2.3.0": 171,
-            "2.2.12": 284,
+            "2.8.0": 130,
+            "2.7.0": 334,
+            "2.6.0": 113,
+            "2.5.0": 226,
+            "2.4.0": 187,
+            "2.3.0": 181,
+            "2.2.12": 293,
             "2.2.11": 28,
             "2.2.10": 633,
-            "2.2.5": 808,
+            "2.2.5": 810,
             "2.2.4": 102,
             "2.2.3": 14,
             "2.2.2": 22,
@@ -9017,7 +9045,7 @@
             "2.2.2": 17
           },
           "armv6": {
-            "2.8.0": 7,
+            "2.8.0": 10,
             "2.7.0": 16,
             "2.6.0": 8,
             "2.5.0": 12,
@@ -9046,21 +9074,21 @@
             "1.1.16": 27
           },
           "arm64": {
-            "2.8.0": 161,
-            "2.7.0": 409,
-            "2.6.0": 146,
-            "2.5.0": 254,
-            "2.4.0": 204,
-            "2.3.0": 170,
-            "2.2.12": 460,
+            "2.8.0": 212,
+            "2.7.0": 421,
+            "2.6.0": 159,
+            "2.5.0": 266,
+            "2.4.0": 210,
+            "2.3.0": 177,
+            "2.2.12": 469,
             "2.2.11": 40,
             "2.2.10": 469,
-            "2.2.5": 465,
+            "2.2.5": 467,
             "2.2.4": 78,
             "2.2.3": 174,
             "2.2.2": 68,
             "2.1.10": 72,
-            "2.1.9": 354,
+            "2.1.9": 355,
             "2.1.8": 156,
             "2.1.7": 38,
             "2.1.6": 67,
@@ -9087,16 +9115,16 @@
             "0.0.2": 33
           },
           "amd64": {
-            "2.8.0": 505,
-            "2.7.0": 1927,
-            "2.6.0": 297,
-            "2.5.0": 580,
-            "2.4.0": 558,
-            "2.3.0": 573,
-            "2.2.12": 1805,
+            "2.8.0": 799,
+            "2.7.0": 1984,
+            "2.6.0": 326,
+            "2.5.0": 597,
+            "2.4.0": 577,
+            "2.3.0": 587,
+            "2.2.12": 1827,
             "2.2.11": 45,
-            "2.2.10": 1651,
-            "2.2.5": 1043,
+            "2.2.10": 1656,
+            "2.2.5": 1044,
             "2.2.4": 284,
             "2.2.3": 65,
             "2.2.2": 26,
@@ -9130,11 +9158,11 @@
         },
         "format": {
           "tar.gz": {
-            "2.8.0": 320,
+            "2.8.0": 363,
             "2.7.0": 384,
             "2.6.0": 62,
-            "2.5.0": 146,
-            "2.4.0": 253,
+            "2.5.0": 147,
+            "2.4.0": 267,
             "2.3.0": 36,
             "2.2.12": 288,
             "2.2.11": 42,
@@ -9171,15 +9199,15 @@
             "0.0.2": 45
           },
           "deb": {
-            "2.8.0": 253,
-            "2.7.0": 887,
+            "2.8.0": 356,
+            "2.7.0": 908,
             "2.6.0": 29,
-            "2.5.0": 83,
+            "2.5.0": 84,
             "2.4.0": 104,
             "2.3.0": 68,
-            "2.2.12": 1207,
+            "2.2.12": 1216,
             "2.2.11": 12,
-            "2.2.10": 454,
+            "2.2.10": 459,
             "2.2.5": 251,
             "2.2.4": 149,
             "2.2.3": 81,
@@ -9200,7 +9228,7 @@
             "1.1.16": 39
           },
           "rpm": {
-            "2.8.0": 12,
+            "2.8.0": 23,
             "2.7.0": 30,
             "2.6.0": 12,
             "2.5.0": 18,
@@ -9229,21 +9257,21 @@
             "1.1.16": 36
           },
           "zip": {
-            "2.8.0": 222,
-            "2.7.0": 866,
-            "2.6.0": 292,
-            "2.5.0": 503,
-            "2.4.0": 471,
-            "2.3.0": 550,
-            "2.2.12": 872,
+            "2.8.0": 320,
+            "2.7.0": 910,
+            "2.6.0": 328,
+            "2.5.0": 527,
+            "2.4.0": 492,
+            "2.3.0": 574,
+            "2.2.12": 903,
             "2.2.11": 45,
             "2.2.10": 734,
-            "2.2.5": 927,
+            "2.2.5": 932,
             "2.2.4": 117,
             "2.2.3": 239,
             "2.2.2": 58,
             "2.1.10": 48,
-            "2.1.9": 608,
+            "2.1.9": 609,
             "2.1.8": 105,
             "2.1.7": 27,
             "2.1.6": 31,
@@ -9270,12 +9298,12 @@
             "0.0.2": 24
           },
           "msi": {
-            "2.8.0": 158,
-            "2.7.0": 645,
-            "2.6.0": 171,
-            "2.5.0": 334,
-            "2.4.0": 271,
-            "2.3.0": 264,
+            "2.8.0": 314,
+            "2.7.0": 664,
+            "2.6.0": 186,
+            "2.5.0": 344,
+            "2.4.0": 282,
+            "2.3.0": 271,
             "2.2.12": 181,
             "2.2.11": 17,
             "2.2.10": 1079,
@@ -9296,11 +9324,11 @@
             "1.1.16": 15
           },
           "txt": {
-            "2.8.0": 21,
-            "2.7.0": 99,
+            "2.8.0": 26,
+            "2.7.0": 106,
             "2.6.0": 14,
             "2.5.0": 13,
-            "2.4.0": 166,
+            "2.4.0": 180,
             "2.3.0": 2,
             "2.2.12": 43,
             "2.2.11": 2,
@@ -9566,25 +9594,25 @@
   {
     "platform": "GitHub",
     "name": "sailpoint-oss/api-specs",
-    "timestamp": "2026-11-23T00:03:24.433Z",
+    "timestamp": "2026-11-30T00:03:27.615Z",
     "metrics": {
       "stars": 18,
       "forks": 24,
       "watchers": 4,
-      "totalIssues": 32,
-      "openIssues": 19,
+      "totalIssues": 33,
+      "openIssues": 20,
       "closedIssues": 13,
       "language": "JavaScript",
-      "size": 630584,
-      "repositoryAge": 1543,
+      "size": 638091,
+      "repositoryAge": 1550,
       "lastActivity": 0,
       "releaseCount": 0,
       "totalReleaseDownloads": 0,
       "latestReleaseDownloads": 0,
-      "viewsCount": 336,
-      "uniqueVisitors": 74,
+      "viewsCount": 193,
+      "uniqueVisitors": 57,
       "latestRelease": null,
-      "clonesCount": 1351,
+      "clonesCount": 5967,
       "topics": 1,
       "license": "MIT License",
       "defaultBranch": "main",
@@ -9610,16 +9638,16 @@
   {
     "platform": "PyPI",
     "name": "sailpoint",
-    "timestamp": "2026-11-23T00:03:36.059Z",
+    "timestamp": "2026-11-30T00:03:38.541Z",
     "metrics": {},
     "error": "Request failed 522: https://pypistats.dev/api/packages/sailpoint/summary"
   },
   {
     "platform": "PowerShell",
     "name": "PSSailPoint",
-    "timestamp": "2026-11-23T00:03:22.904Z",
+    "timestamp": "2026-11-30T00:03:24.599Z",
     "metrics": {
-      "downloadsTotal": 31005,
+      "downloadsTotal": 31034,
       "downloadsRange": [
         {
           "day": "2026-09-23T08:37:56.563Z",
@@ -9698,7 +9726,7 @@
         },
         {
           "day": "2026-08-31T08:22:30.650Z",
-          "downloads": 29,
+          "downloads": 32,
           "version": "2.1.27"
         },
         {
@@ -10053,7 +10081,7 @@
         },
         {
           "day": "2024-07-15T12:48:38.457Z",
-          "downloads": 5383,
+          "downloads": 5409,
           "version": "1.3.2"
         },
         {
@@ -10137,13 +10165,13 @@
   {
     "platform": "PowerShell",
     "name": "PSSailpoint.V3",
-    "timestamp": "2026-11-23T00:03:17.325Z",
+    "timestamp": "2026-11-30T00:03:19.740Z",
     "metrics": {
-      "downloadsTotal": 18502,
+      "downloadsTotal": 18514,
       "downloadsRange": [
         {
           "day": "2026-03-04T08:09:50.910Z",
-          "downloads": 937,
+          "downloads": 949,
           "version": "1.7.22"
         },
         {
@@ -10337,11 +10365,11 @@
           "version": "1.4.3"
         }
       ],
-      "latestVersionDownloads": 937,
+      "latestVersionDownloads": 949,
       "latestVersion": "1.7.22",
       "latestVersionDate": "2026-03-04T08:09:50.910Z",
       "versionCount": 39,
-      "lastUpdated": "2026-11-21T04:40:01.290Z",
+      "lastUpdated": "2026-11-29T05:00:01.280Z",
       "authors": "OpenAPI Generator Team",
       "description": "PSSailpoint.V3 - the PowerShell module for Identity Security Cloud V3 API",
       "packageSize": 1039941,
@@ -10352,13 +10380,13 @@
   {
     "platform": "PowerShell",
     "name": "PSSailpoint.Beta",
-    "timestamp": "2026-11-23T00:03:17.828Z",
+    "timestamp": "2026-11-30T00:03:20.167Z",
     "metrics": {
-      "downloadsTotal": 19138,
+      "downloadsTotal": 19166,
       "downloadsRange": [
         {
           "day": "2026-03-04T08:09:57.800Z",
-          "downloads": 1193,
+          "downloads": 1221,
           "version": "1.7.22"
         },
         {
@@ -10552,11 +10580,11 @@
           "version": "1.4.3"
         }
       ],
-      "latestVersionDownloads": 1193,
+      "latestVersionDownloads": 1221,
       "latestVersion": "1.7.22",
       "latestVersionDate": "2026-03-04T08:09:57.800Z",
       "versionCount": 39,
-      "lastUpdated": "2026-11-22T23:20:01.177Z",
+      "lastUpdated": "2026-11-29T09:20:01.243Z",
       "authors": "OpenAPI Generator Team",
       "description": "PSSailpoint.Beta - the PowerShell module for Identity Security Cloud Beta API",
       "packageSize": 1579376,
@@ -10567,13 +10595,13 @@
   {
     "platform": "PowerShell",
     "name": "PSSailpoint.V2024",
-    "timestamp": "2026-11-23T00:03:18.020Z",
+    "timestamp": "2026-11-30T00:03:20.344Z",
     "metrics": {
-      "downloadsTotal": 18612,
+      "downloadsTotal": 18640,
       "downloadsRange": [
         {
           "day": "2026-03-04T08:10:05.453Z",
-          "downloads": 1140,
+          "downloads": 1168,
           "version": "1.7.22"
         },
         {
@@ -10762,11 +10790,11 @@
           "version": "1.4.3"
         }
       ],
-      "latestVersionDownloads": 1140,
+      "latestVersionDownloads": 1168,
       "latestVersion": "1.7.22",
       "latestVersionDate": "2026-03-04T08:10:05.453Z",
       "versionCount": 38,
-      "lastUpdated": "2026-11-22T23:20:01.177Z",
+      "lastUpdated": "2026-11-29T09:20:01.243Z",
       "authors": "OpenAPI Generator Team",
       "description": "PSSailpoint.V2024 - the PowerShell module for Identity Security Cloud V2024 API",
       "packageSize": 1948744,
@@ -10777,13 +10805,13 @@
   {
     "platform": "PowerShell",
     "name": "PSSailpoint.V2025",
-    "timestamp": "2026-11-23T00:03:17.610Z",
+    "timestamp": "2026-11-30T00:03:20.004Z",
     "metrics": {
-      "downloadsTotal": 7514,
+      "downloadsTotal": 7525,
       "downloadsRange": [
         {
           "day": "2026-03-04T08:10:12.590Z",
-          "downloads": 857,
+          "downloads": 868,
           "version": "1.7.22"
         },
         {
@@ -10917,11 +10945,11 @@
           "version": "1.5.0"
         }
       ],
-      "latestVersionDownloads": 857,
+      "latestVersionDownloads": 868,
       "latestVersion": "1.7.22",
       "latestVersionDate": "2026-03-04T08:10:12.590Z",
       "versionCount": 27,
-      "lastUpdated": "2026-11-21T07:00:00.980Z",
+      "lastUpdated": "2026-11-29T07:00:01.077Z",
       "authors": "OpenAPI Generator Team",
       "description": "PSSailpoint.V2025 - the PowerShell module for Identity Security Cloud V2025 API",
       "packageSize": 2221728,
